@@ -2,6 +2,8 @@
 
 An interactive low-poly simulation for learning why AI data-center buildout is a systems problem rather than a GPU-count problem.
 
+Live demo: <https://samay58.github.io/ai-datacenter-buildout-simulation/>
+
 ## Run locally
 
 The site is dependency-free. Serve the folder so the canvas and page behave like a real site:
