@@ -4,6 +4,8 @@ An interactive low-poly simulation for learning why AI data-center buildout is a
 
 Live demo: <https://samay58.github.io/ai-datacenter-buildout-simulation/>
 
+Status: parked. This is a rejected first prototype. See [POSTMORTEM.md](POSTMORTEM.md) before reopening it.
+
 ## Run locally
 
 The site is dependency-free. Serve the folder so the canvas and page behave like a real site:
